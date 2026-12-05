@@ -1,0 +1,300 @@
+# مكتبة openimageio للغة APL
+
+مكتبة OpenImageIO للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `OpenImageIO`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل openimageio
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد OpenImageIO
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `OpenImageIO`، فلازم تكون متسطبة:
+
+```
+pip install OpenImageIO
+```
+
+## الكلمات اللي بتضيفها
+
+**270 عنصراً عربياً** (الدوال: 258، الثوابت: 12).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `افتح_يماج_IO_افتح_يماج_IO_ROI` | `OpenImageIO.OpenImageIO.ROI` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ROI_انسخ` | `OpenImageIO.OpenImageIO.ROI.copy` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ROI_يحتوي` | `OpenImageIO.OpenImageIO.ROI.contains` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_اجريجات` | `OpenImageIO.OpenImageIO.AGGREGATE` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة` | `OpenImageIO.OpenImageIO.ParamValue` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة` | `OpenImageIO.OpenImageIO.ParamValueList` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة_أضف_ور_ريبلاك` | `OpenImageIO.OpenImageIO.ParamValueList.add_or_replace` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة_ألحق` | `OpenImageIO.OpenImageIO.ParamValueList.append` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة_اتريبوت` | `OpenImageIO.OpenImageIO.ParamValueList.attribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة_احذف` | `OpenImageIO.OpenImageIO.ParamValueList.remove` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة_امسح` | `OpenImageIO.OpenImageIO.ParamValueList.clear` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة_رتّب` | `OpenImageIO.OpenImageIO.ParamValueList.sort` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة_ريسيز` | `OpenImageIO.OpenImageIO.ParamValueList.resize` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة_فري` | `OpenImageIO.OpenImageIO.ParamValueList.free` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة_ميرج` | `OpenImageIO.OpenImageIO.ParamValueList.merge` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بارام_قيمة_قائمة_يحتوي` | `OpenImageIO.OpenImageIO.ParamValueList.contains` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_باسيتيب` | `OpenImageIO.OpenImageIO.BASETYPE` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_بيكسيل_إحصاءات` | `OpenImageIO.OpenImageIO.PixelStats` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم` | `OpenImageIO.OpenImageIO.TextureSystem` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_أغلق` | `OpenImageIO.OpenImageIO.TextureSystem.close` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_أغلق_كل` | `OpenImageIO.OpenImageIO.TextureSystem.close_all` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_اتريبوت` | `OpenImageIO.OpenImageIO.TextureSystem.attribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_تيكستور` | `OpenImageIO.OpenImageIO.TextureSystem.texture` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_تيكستور_3_د` | `OpenImageIO.OpenImageIO.TextureSystem.texture3d` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_جيتاتريبوت` | `OpenImageIO.OpenImageIO.TextureSystem.getattribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_جيتاتريبوتيتيب` | `OpenImageIO.OpenImageIO.TextureSystem.getattributetype` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_جيتستاتس` | `OpenImageIO.OpenImageIO.TextureSystem.getstats` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_جيتيرور` | `OpenImageIO.OpenImageIO.TextureSystem.geterror` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_ريسولف_فيلينام` | `OpenImageIO.OpenImageIO.TextureSystem.resolve_filename` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_ريسولف_وديم` | `OpenImageIO.OpenImageIO.TextureSystem.resolve_udim` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_ريسيت_إحصاءات` | `OpenImageIO.OpenImageIO.TextureSystem.reset_stats` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_هل_وديم` | `OpenImageIO.OpenImageIO.TextureSystem.is_udim` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_يماجيسبيك` | `OpenImageIO.OpenImageIO.TextureSystem.imagespec` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_يملك_خطأ` | `OpenImageIO.OpenImageIO.TextureSystem.has_error` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_ينفاليدات` | `OpenImageIO.OpenImageIO.TextureSystem.invalidate` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_ينفاليدات_كل` | `OpenImageIO.OpenImageIO.TextureSystem.invalidate_all` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_ينفيرونمينت` | `OpenImageIO.OpenImageIO.TextureSystem.environment` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_سيستيم_ينفينتوري_وديم` | `OpenImageIO.OpenImageIO.TextureSystem.inventory_udim` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_تيكستور_وبت` | `OpenImageIO.OpenImageIO.TextureOpt` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات` | `OpenImageIO.OpenImageIO.DeepData` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_أدرج_سامبليس` | `OpenImageIO.OpenImageIO.DeepData.insert_samples` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_الوكاتيد` | `OpenImageIO.OpenImageIO.DeepData.allocated` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_امسح` | `OpenImageIO.OpenImageIO.DeepData.clear` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_انسخ_ديب_بيكسيل` | `OpenImageIO.OpenImageIO.DeepData.copy_deep_pixel` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_انسخ_ديب_عينة` | `OpenImageIO.OpenImageIO.DeepData.copy_deep_sample` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_تشانيلتيب` | `OpenImageIO.OpenImageIO.DeepData.channeltype` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_تشانيلسيز` | `OpenImageIO.OpenImageIO.DeepData.channelsize` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_تشانيلنام` | `OpenImageIO.OpenImageIO.DeepData.channelname` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_ديب_قيمة` | `OpenImageIO.OpenImageIO.DeepData.deep_value` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_ديب_قيمة_وينت` | `OpenImageIO.OpenImageIO.DeepData.deep_value_uint` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_رتّب` | `OpenImageIO.OpenImageIO.DeepData.sort` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_سام_تشانيلتيبيس` | `OpenImageIO.OpenImageIO.DeepData.same_channeltypes` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_سامبليس` | `OpenImageIO.OpenImageIO.DeepData.samples` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_سامبليسيز` | `OpenImageIO.OpenImageIO.DeepData.samplesize` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_ضبط_ديب_قيمة` | `OpenImageIO.OpenImageIO.DeepData.set_deep_value` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_ضبط_ديب_قيمة_وينت` | `OpenImageIO.OpenImageIO.DeepData.set_deep_value_uint` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_ضبط_سامبليس` | `OpenImageIO.OpenImageIO.DeepData.set_samples` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_ضبط_كاباسيتي` | `OpenImageIO.OpenImageIO.DeepData.set_capacity` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_فري` | `OpenImageIO.OpenImageIO.DeepData.free` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_قسّم` | `OpenImageIO.OpenImageIO.DeepData.split` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_كاباسيتي` | `OpenImageIO.OpenImageIO.DeepData.capacity` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_ميرج_ديب_بيكسيلس` | `OpenImageIO.OpenImageIO.DeepData.merge_deep_pixels` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_ميرج_وفيرلابس` | `OpenImageIO.OpenImageIO.DeepData.merge_overlaps` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_وباكوي_ز` | `OpenImageIO.OpenImageIO.DeepData.opaque_z` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_وكلوسيون_كول` | `OpenImageIO.OpenImageIO.DeepData.occlusion_cull` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_يراس_سامبليس` | `OpenImageIO.OpenImageIO.DeepData.erase_samples` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_ينيت` | `OpenImageIO.OpenImageIO.DeepData.init` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ديب_بيانات_ينيتياليزيد` | `OpenImageIO.OpenImageIO.DeepData.initialized` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_فيكسيمانتيكس` | `OpenImageIO.OpenImageIO.VECSEMANTICS` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد` | `OpenImageIO.OpenImageIO.ColorConfig` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_بارس_كولور_سباك_فروم_نص` | `OpenImageIO.OpenImageIO.ColorConfig.parseColorSpaceFromString` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_افتراضي_ديسبلي_اسم` | `OpenImageIO.OpenImageIO.ColorConfig.getDefaultDisplayName` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_افتراضي_عرض_اسم` | `OpenImageIO.OpenImageIO.ColorConfig.getDefaultViewName` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_الياسيس` | `OpenImageIO.OpenImageIO.ColorConfig.getAliases` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_ترانسفير_فونكتيون_جاما` | `OpenImageIO.OpenImageIO.ColorConfig.get_transfer_function_gamma` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_تشروماتيسيتيس` | `OpenImageIO.OpenImageIO.ColorConfig.get_chromaticities` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_ديسبلي_اسم_حسب_فهرس` | `OpenImageIO.OpenImageIO.ColorConfig.getDisplayNameByIndex` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_ديسبلي_عرض_كولور_سباك_اسم` | `OpenImageIO.OpenImageIO.ColorConfig.getDisplayViewColorSpaceName` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_ديسبلي_عرض_لوكس` | `OpenImageIO.OpenImageIO.ColorConfig.getDisplayViewLooks` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_ديسبلي_ناميس` | `OpenImageIO.OpenImageIO.ColorConfig.getDisplayNames` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_رول_حسب_فهرس` | `OpenImageIO.OpenImageIO.ColorConfig.getRoleByIndex` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_روليس` | `OpenImageIO.OpenImageIO.ColorConfig.getRoles` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_سيكب` | `OpenImageIO.OpenImageIO.ColorConfig.get_cicp` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_عرض_اسم_حسب_فهرس` | `OpenImageIO.OpenImageIO.ColorConfig.getViewNameByIndex` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_عرض_ناميس` | `OpenImageIO.OpenImageIO.ColorConfig.getViewNames` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_كولور_سباك_اسم_حسب_رول` | `OpenImageIO.OpenImageIO.ColorConfig.getColorSpaceNameByRole` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_كولور_سباك_اسم_حسب_فهرس` | `OpenImageIO.OpenImageIO.ColorConfig.getColorSpaceNameByIndex` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_كولور_سباك_بيانات_نوع` | `OpenImageIO.OpenImageIO.ColorConfig.getColorSpaceDataType` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_كولور_سباك_فاميلي_حسب_اسم` | `OpenImageIO.OpenImageIO.ColorConfig.getColorSpaceFamilyByName` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_كولور_سباك_فروم_فيليباث` | `OpenImageIO.OpenImageIO.ColorConfig.getColorSpaceFromFilepath` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_كولور_سباك_فهرس` | `OpenImageIO.OpenImageIO.ColorConfig.getColorSpaceIndex` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_كولور_سباك_ناميس` | `OpenImageIO.OpenImageIO.ColorConfig.getColorSpaceNames` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_كولور_ينتيروب_يد` | `OpenImageIO.OpenImageIO.ColorConfig.get_color_interop_id` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_لوك_اسم_حسب_فهرس` | `OpenImageIO.OpenImageIO.ColorConfig.getLookNameByIndex` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_لوك_ناميس` | `OpenImageIO.OpenImageIO.ColorConfig.getLookNames` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_ناميد_ترانسفورم_اسم_حسب_فهرس` | `OpenImageIO.OpenImageIO.ColorConfig.getNamedTransformNameByIndex` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_ناميد_ترانسفورم_الياسيس` | `OpenImageIO.OpenImageIO.ColorConfig.getNamedTransformAliases` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_ناميد_ترانسفورم_ناميس` | `OpenImageIO.OpenImageIO.ColorConfig.getNamedTransformNames` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_نوم_ديسبليس` | `OpenImageIO.OpenImageIO.ColorConfig.getNumDisplays` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_نوم_روليس` | `OpenImageIO.OpenImageIO.ColorConfig.getNumRoles` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_نوم_عروض` | `OpenImageIO.OpenImageIO.ColorConfig.getNumViews` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_نوم_كولور_سباسيس` | `OpenImageIO.OpenImageIO.ColorConfig.getNumColorSpaces` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_نوم_لوكس` | `OpenImageIO.OpenImageIO.ColorConfig.getNumLooks` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جلب_نوم_ناميد_ترانسفورمس` | `OpenImageIO.OpenImageIO.ColorConfig.getNumNamedTransforms` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_جيتيرور` | `OpenImageIO.OpenImageIO.ColorConfig.geterror` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_ريسولف` | `OpenImageIO.OpenImageIO.ColorConfig.resolve` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_فيليباث_فقط_مطابقات_افتراضي_رول` | `OpenImageIO.OpenImageIO.ColorConfig.filepathOnlyMatchesDefaultRule` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_كونفيجنام` | `OpenImageIO.OpenImageIO.ColorConfig.configname` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_هل_بيانات` | `OpenImageIO.OpenImageIO.ColorConfig.isData` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_هل_كولور_سباك_اكتيف` | `OpenImageIO.OpenImageIO.ColorConfig.isColorSpaceActive` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_هل_كولور_سباك_لينير` | `OpenImageIO.OpenImageIO.ColorConfig.isColorSpaceLinear` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كولور_إعداد_يكويفالينت` | `OpenImageIO.OpenImageIO.ColorConfig.equivalent` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_كومبار_ريسولتس` | `OpenImageIO.OpenImageIO.CompareResults` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ماك_تيكستور_نمط` | `OpenImageIO.OpenImageIO.MakeTextureMode` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ميب_نمط` | `OpenImageIO.OpenImageIO.MipMode` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك` | `OpenImageIO.OpenImageIO.TypeDesc` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_باسيسيز` | `OpenImageIO.OpenImageIO.TypeDesc.basesize` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_باسيفالويس` | `OpenImageIO.OpenImageIO.TypeDesc.basevalues` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_حجم` | `OpenImageIO.OpenImageIO.TypeDesc.size` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_فرومسترينج` | `OpenImageIO.OpenImageIO.TypeDesc.fromstring` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_ك_نص` | `OpenImageIO.OpenImageIO.TypeDesc.c_str` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_نوميليمينتس` | `OpenImageIO.OpenImageIO.TypeDesc.numelements` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_هل_بوكس_2` | `OpenImageIO.OpenImageIO.TypeDesc.is_box2` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_هل_بوكس_3` | `OpenImageIO.OpenImageIO.TypeDesc.is_box3` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_هل_فيك_2` | `OpenImageIO.OpenImageIO.TypeDesc.is_vec2` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_هل_فيك_3` | `OpenImageIO.OpenImageIO.TypeDesc.is_vec3` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_هل_فيك_4` | `OpenImageIO.OpenImageIO.TypeDesc.is_vec4` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_وناري` | `OpenImageIO.OpenImageIO.TypeDesc.unarray` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_يكويفالينت` | `OpenImageIO.OpenImageIO.TypeDesc.equivalent` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_يليمينتسيز` | `OpenImageIO.OpenImageIO.TypeDesc.elementsize` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نوع_ديسك_يليمينتيب` | `OpenImageIO.OpenImageIO.TypeDesc.elementtype` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_نون_فينيت_فيكس_نمط` | `OpenImageIO.OpenImageIO.NonFiniteFixMode` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_وراب` | `OpenImageIO.OpenImageIO.Wrap` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت` | `OpenImageIO.OpenImageIO.ImageOutput` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_أغلق` | `OpenImageIO.OpenImageIO.ImageOutput.close` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_افتح` | `OpenImageIO.OpenImageIO.ImageOutput.open` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_اكتب_تيل` | `OpenImageIO.OpenImageIO.ImageOutput.write_tile` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_اكتب_تيليس` | `OpenImageIO.OpenImageIO.ImageOutput.write_tiles` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_اكتب_ديب_تيليس` | `OpenImageIO.OpenImageIO.ImageOutput.write_deep_tiles` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_اكتب_ديب_سكانلينيس` | `OpenImageIO.OpenImageIO.ImageOutput.write_deep_scanlines` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_اكتب_ديب_يماج` | `OpenImageIO.OpenImageIO.ImageOutput.write_deep_image` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_اكتب_سكانلين` | `OpenImageIO.OpenImageIO.ImageOutput.write_scanline` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_اكتب_سكانلينيس` | `OpenImageIO.OpenImageIO.ImageOutput.write_scanlines` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_اكتب_يماج` | `OpenImageIO.OpenImageIO.ImageOutput.write_image` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_انسخ_يماج` | `OpenImageIO.OpenImageIO.ImageOutput.copy_image` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_جيتيرور` | `OpenImageIO.OpenImageIO.ImageOutput.geterror` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_سبيك` | `OpenImageIO.OpenImageIO.ImageOutput.spec` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_سوبورتس` | `OpenImageIO.OpenImageIO.ImageOutput.supports` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_ضبط_ثومبنيل` | `OpenImageIO.OpenImageIO.ImageOutput.set_thumbnail` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_اوتبوت_فورمات_اسم` | `OpenImageIO.OpenImageIO.ImageOutput.format_name` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف` | `OpenImageIO.OpenImageIO.ImageBuf` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_اقرأ` | `OpenImageIO.OpenImageIO.ImageBuf.read` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_اكتب` | `OpenImageIO.OpenImageIO.ImageBuf.write` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_الجو` | `OpenImageIO.OpenImageIO.ImageBufAlgo` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_امسح` | `OpenImageIO.OpenImageIO.ImageBuf.clear` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_امسح_ثومبنيل` | `OpenImageIO.OpenImageIO.ImageBuf.clear_thumbnail` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_انسخ` | `OpenImageIO.OpenImageIO.ImageBuf.copy` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_انسخ_بيكسيلس` | `OpenImageIO.OpenImageIO.ImageBuf.copy_pixels` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_انسخ_ميتاداتا` | `OpenImageIO.OpenImageIO.ImageBuf.copy_metadata` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_بيكسيلينديكس` | `OpenImageIO.OpenImageIO.ImageBuf.pixelindex` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_جلب_بيكسيلس` | `OpenImageIO.OpenImageIO.ImageBuf.get_pixels` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_جلب_ثومبنيل` | `OpenImageIO.OpenImageIO.ImageBuf.get_thumbnail` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_جيتبيكسيل` | `OpenImageIO.OpenImageIO.ImageBuf.getpixel` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_جيتشانيل` | `OpenImageIO.OpenImageIO.ImageBuf.getchannel` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_جيتيرور` | `OpenImageIO.OpenImageIO.ImageBuf.geterror` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ديب_أدرج_سامبليس` | `OpenImageIO.OpenImageIO.ImageBuf.deep_insert_samples` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ديب_سامبليس` | `OpenImageIO.OpenImageIO.ImageBuf.deep_samples` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ديب_قيمة` | `OpenImageIO.OpenImageIO.ImageBuf.deep_value` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ديب_قيمة_وينت` | `OpenImageIO.OpenImageIO.ImageBuf.deep_value_uint` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ديب_يراس_سامبليس` | `OpenImageIO.OpenImageIO.ImageBuf.deep_erase_samples` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ديبداتا` | `OpenImageIO.OpenImageIO.ImageBuf.deepdata` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ريسيت` | `OpenImageIO.OpenImageIO.ImageBuf.reset` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_سبيك` | `OpenImageIO.OpenImageIO.ImageBuf.spec` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_سبيكمود` | `OpenImageIO.OpenImageIO.ImageBuf.specmod` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_سواب` | `OpenImageIO.OpenImageIO.ImageBuf.swap` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_سيتبيكسيل` | `OpenImageIO.OpenImageIO.ImageBuf.setpixel` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ضبط_اكتب_تيليس` | `OpenImageIO.OpenImageIO.ImageBuf.set_write_tiles` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ضبط_اكتب_فورمات` | `OpenImageIO.OpenImageIO.ImageBuf.set_write_format` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ضبط_بيكسيلس` | `OpenImageIO.OpenImageIO.ImageBuf.set_pixels` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ضبط_ثومبنيل` | `OpenImageIO.OpenImageIO.ImageBuf.set_thumbnail` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ضبط_ديب_سامبليس` | `OpenImageIO.OpenImageIO.ImageBuf.set_deep_samples` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ضبط_ديب_قيمة` | `OpenImageIO.OpenImageIO.ImageBuf.set_deep_value` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ضبط_ديب_قيمة_وينت` | `OpenImageIO.OpenImageIO.ImageBuf.set_deep_value_uint` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ضبط_فول` | `OpenImageIO.OpenImageIO.ImageBuf.set_full` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ضبط_وريجين` | `OpenImageIO.OpenImageIO.ImageBuf.set_origin` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ماك_وريتابل` | `OpenImageIO.OpenImageIO.ImageBuf.make_writable` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ميرج_ميتاداتا` | `OpenImageIO.OpenImageIO.ImageBuf.merge_metadata` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ناتيفيسبيك` | `OpenImageIO.OpenImageIO.ImageBuf.nativespec` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ينتيربيكسيل` | `OpenImageIO.OpenImageIO.ImageBuf.interppixel` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ينتيربيكسيل_NDC` | `OpenImageIO.OpenImageIO.ImageBuf.interppixel_NDC` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ينتيربيكسيل_NDC_فول` | `OpenImageIO.OpenImageIO.ImageBuf.interppixel_NDC_full` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ينتيربيكسيل_بيكوبيك` | `OpenImageIO.OpenImageIO.ImageBuf.interppixel_bicubic` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ينتيربيكسيل_بيكوبيك_NDC` | `OpenImageIO.OpenImageIO.ImageBuf.interppixel_bicubic_NDC` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_بوف_ينيت_سبيك` | `OpenImageIO.OpenImageIO.ImageBuf.init_spec` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة` | `OpenImageIO.OpenImageIO.ImageCache` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_اتريبوت` | `OpenImageIO.OpenImageIO.ImageCache.attribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_جلب_بيكسيلس` | `OpenImageIO.OpenImageIO.ImageCache.get_pixels` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_جلب_ذاكرة_مؤقتة_ديمينسيونس` | `OpenImageIO.OpenImageIO.ImageCache.get_cache_dimensions` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_جلب_يماجيسبيك` | `OpenImageIO.OpenImageIO.ImageCache.get_imagespec` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_جيتاتريبوت` | `OpenImageIO.OpenImageIO.ImageCache.getattribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_جيتاتريبوتيتيب` | `OpenImageIO.OpenImageIO.ImageCache.getattributetype` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_جيتستاتس` | `OpenImageIO.OpenImageIO.ImageCache.getstats` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_جيتيرور` | `OpenImageIO.OpenImageIO.ImageCache.geterror` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_ريسولف_فيلينام` | `OpenImageIO.OpenImageIO.ImageCache.resolve_filename` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_ينفاليدات` | `OpenImageIO.OpenImageIO.ImageCache.invalidate` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ذاكرة_مؤقتة_ينفاليدات_كل` | `OpenImageIO.OpenImageIO.ImageCache.invalidate_all` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك` | `OpenImageIO.OpenImageIO.ImageSpec` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_إلى_كسمل` | `OpenImageIO.OpenImageIO.ImageSpec.to_xml` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_اتريبوت` | `OpenImageIO.OpenImageIO.ImageSpec.attribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_افتراضي_تشانيل_ناميس` | `OpenImageIO.OpenImageIO.ImageSpec.default_channel_names` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_انسخ` | `OpenImageIO.OpenImageIO.ImageSpec.copy` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_انسخ_ديمينسيونس` | `OpenImageIO.OpenImageIO.ImageSpec.copy_dimensions` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_بيكسيل_بايتات` | `OpenImageIO.OpenImageIO.ImageSpec.pixel_bytes` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_تشانيل_اسم` | `OpenImageIO.OpenImageIO.ImageSpec.channel_name` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_تشانيل_بايتات` | `OpenImageIO.OpenImageIO.ImageSpec.channel_bytes` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_تشانيلفورمات` | `OpenImageIO.OpenImageIO.ImageSpec.channelformat` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_تشانيلينديكس` | `OpenImageIO.OpenImageIO.ImageSpec.channelindex` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_تيل_بايتات` | `OpenImageIO.OpenImageIO.ImageSpec.tile_bytes` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_تيل_بيكسيلس` | `OpenImageIO.OpenImageIO.ImageSpec.tile_pixels` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_جلب` | `OpenImageIO.OpenImageIO.ImageSpec.get` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_جلب_بايتات_اتريبوت` | `OpenImageIO.OpenImageIO.ImageSpec.get_bytes_attribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_جلب_تشانيلفورماتس` | `OpenImageIO.OpenImageIO.ImageSpec.get_channelformats` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_جلب_صحيح_اتريبوت` | `OpenImageIO.OpenImageIO.ImageSpec.get_int_attribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_جلب_عشري_اتريبوت` | `OpenImageIO.OpenImageIO.ImageSpec.get_float_attribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_جلب_نص_اتريبوت` | `OpenImageIO.OpenImageIO.ImageSpec.get_string_attribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_جيتاتريبوت` | `OpenImageIO.OpenImageIO.ImageSpec.getattribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_حجم_ت_ساف` | `OpenImageIO.OpenImageIO.ImageSpec.size_t_safe` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_سكانلين_بايتات` | `OpenImageIO.OpenImageIO.ImageSpec.scanline_bytes` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_سيرياليز` | `OpenImageIO.OpenImageIO.ImageSpec.serialize` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_ضبط_فورمات` | `OpenImageIO.OpenImageIO.ImageSpec.set_format` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_ضبط_كولورسباك` | `OpenImageIO.OpenImageIO.ImageSpec.set_colorspace` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_فاليد_تيل_مدى` | `OpenImageIO.OpenImageIO.ImageSpec.valid_tile_range` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_فروم_كسمل` | `OpenImageIO.OpenImageIO.ImageSpec.from_xml` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_يراس_اتريبوت` | `OpenImageIO.OpenImageIO.ImageSpec.erase_attribute` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_يماج_بايتات` | `OpenImageIO.OpenImageIO.ImageSpec.image_bytes` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_سبيك_يماج_بيكسيلس` | `OpenImageIO.OpenImageIO.ImageSpec.image_pixels` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت` | `OpenImageIO.OpenImageIO.ImageInput` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_أغلق` | `OpenImageIO.OpenImageIO.ImageInput.close` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_ابحث_سوبيماج` | `OpenImageIO.OpenImageIO.ImageInput.seek_subimage` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_اقرأ_تيل` | `OpenImageIO.OpenImageIO.ImageInput.read_tile` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_اقرأ_تيليس` | `OpenImageIO.OpenImageIO.ImageInput.read_tiles` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_اقرأ_سكانلين` | `OpenImageIO.OpenImageIO.ImageInput.read_scanline` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_اقرأ_سكانلينيس` | `OpenImageIO.OpenImageIO.ImageInput.read_scanlines` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_اقرأ_ناتيف_ديب_تيليس` | `OpenImageIO.OpenImageIO.ImageInput.read_native_deep_tiles` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_اقرأ_ناتيف_ديب_سكانلينيس` | `OpenImageIO.OpenImageIO.ImageInput.read_native_deep_scanlines` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_اقرأ_ناتيف_ديب_يماج` | `OpenImageIO.OpenImageIO.ImageInput.read_native_deep_image` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_اقرأ_يماج` | `OpenImageIO.OpenImageIO.ImageInput.read_image` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_جلب_ثومبنيل` | `OpenImageIO.OpenImageIO.ImageInput.get_thumbnail` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_جيتيرور` | `OpenImageIO.OpenImageIO.ImageInput.geterror` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_سبيك` | `OpenImageIO.OpenImageIO.ImageInput.spec` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_سبيك_ديمينسيونس` | `OpenImageIO.OpenImageIO.ImageInput.spec_dimensions` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_سوبورتس` | `OpenImageIO.OpenImageIO.ImageInput.supports` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_فاليد_ملف` | `OpenImageIO.OpenImageIO.ImageInput.valid_file` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_فورمات_اسم` | `OpenImageIO.OpenImageIO.ImageInput.format_name` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_كورينت_سوبيماج` | `OpenImageIO.OpenImageIO.ImageInput.current_subimage` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_يماج_ينبوت_كورينت_ميبليفيل` | `OpenImageIO.OpenImageIO.ImageInput.current_miplevel` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ينتيرب` | `OpenImageIO.OpenImageIO.Interp` | دالة |
+| `افتح_يماج_IO_افتح_يماج_IO_ينتيرب_نمط` | `OpenImageIO.OpenImageIO.InterpMode` | دالة |
+| `افتح_يماج_IO_INTRO_نص` | `OpenImageIO.INTRO_STRING` | ثابت |
+| `افتح_يماج_IO_افتح_يماج_IO_INTRO_نص` | `OpenImageIO.OpenImageIO.INTRO_STRING` | ثابت |
+| `افتح_يماج_IO_افتح_يماج_IO_فيرسيون` | `OpenImageIO.OpenImageIO.VERSION` | ثابت |
+| `افتح_يماج_IO_افتح_يماج_IO_فيرسيون_MAJOR` | `OpenImageIO.OpenImageIO.VERSION_MAJOR` | ثابت |
+| `افتح_يماج_IO_افتح_يماج_IO_فيرسيون_MINOR` | `OpenImageIO.OpenImageIO.VERSION_MINOR` | ثابت |
+| `افتح_يماج_IO_افتح_يماج_IO_فيرسيون_PATCH` | `OpenImageIO.OpenImageIO.VERSION_PATCH` | ثابت |
+| `افتح_يماج_IO_افتح_يماج_IO_فيرسيون_نص` | `OpenImageIO.OpenImageIO.VERSION_STRING` | ثابت |
+| `افتح_يماج_IO_فيرسيون` | `OpenImageIO.VERSION` | ثابت |
+| `افتح_يماج_IO_فيرسيون_MAJOR` | `OpenImageIO.VERSION_MAJOR` | ثابت |
+| `افتح_يماج_IO_فيرسيون_MINOR` | `OpenImageIO.VERSION_MINOR` | ثابت |
+| `افتح_يماج_IO_فيرسيون_PATCH` | `OpenImageIO.VERSION_PATCH` | ثابت |
+| `افتح_يماج_IO_فيرسيون_نص` | `OpenImageIO.VERSION_STRING` | ثابت |

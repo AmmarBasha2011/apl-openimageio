@@ -1,0 +1,20 @@
+{
+  "name": "openimageio",
+  "package": "OpenImageIO",
+  "version": "1.0.0",
+  "title": "مكتبة openimageio — مكتبة OpenImageIO للغة APL للغة APL",
+  "description": "مكتبة OpenImageIO للغة APL. كلمات عربية للغة APL تلف حزمة OpenImageIO.",
+  "entry": "openimageio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "OpenImageIO"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openimageio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openimageio"
+}
